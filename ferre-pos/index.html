@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173e35">
+<meta name="description" content="FerrePOS: punto de venta y administración de ferretería.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>FerrePOS | Gestión de ferretería</title>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido principal</a>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark" aria-hidden="true">F</div><div><strong>FerrePOS</strong><small>Gestión de ferretería</small></div></div>
+  <div class="top-actions"><span id="connection" role="status" class="status"></span><label class="theme-control" for="theme-select"><span>Apariencia</span><select id="theme-select"><option value="light">Claro</option><option value="dark">Oscuro</option><option value="contrast">Alto contraste</option></select></label><button id="textsize" aria-pressed="false" class="secondary">A+ Texto grande</button><button id="install" hidden class="secondary">Instalar aplicación</button></div>
+</header>
+<div class="layout">
+<aside class="sidebar"><nav aria-label="Módulos del sistema" id="nav"></nav><div class="sidebar-foot"><strong>Entorno de práctica</strong><p>Datos de ejemplo · Documentos no tributarios</p></div></aside>
+<main id="main" tabindex="-1">
+<div id="page"></div>
+<p id="notice" role="status" aria-live="polite" class="notice" hidden></p>
+</main>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"><form id="dialog-form"><h2 id="dialog-title"></h2><div id="dialog-body"></div><div class="dialog-actions"><button type="button" id="cancel" class="secondary">Cancelar</button><button type="submit" id="dialog-submit" class="primary">Confirmar</button></div><p id="dialog-error" role="alert" class="error" hidden></p></form></dialog>
+<script src="app.js" defer></script>
+</body></html>
